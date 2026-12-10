@@ -27,6 +27,15 @@ redirect_from:
 
   <div class="education-list">
     <article class="education-card">
+      <div class="education-card__date">2026 – Now</div>
+      <div class="education-card__body">
+        <h3>PhD Student</h3>
+        <p class="education-card__school">The Chinese University of Hong Kong</p>
+        <p class="education-card__location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Hong Kong SAR</p>
+      </div>
+    </article>
+
+    <article class="education-card">
       <div class="education-card__date">Sep 2024 – May 2026</div>
       <div class="education-card__body">
         <h3>Master of Science in Data Science</h3>

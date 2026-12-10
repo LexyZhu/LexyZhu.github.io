@@ -14,7 +14,7 @@ baseurl                  : ""
 
 # Site Settings
 title                    : "Lexy Zhu"
-description              : "Incoming PhD student at the Chinese University of Hong Kong"
+description              : "PhD student at the Chinese University of Hong Kong"
 repository               : "LexyZhu"
 google_scholar_stats_use_cdn : true
 
