@@ -12,8 +12,6 @@ redirect_from:
   <h1>About</h1>
 
   <p>Hi! I’m <strong>Lexy Zhu</strong> (朱乐萱). The approximate English pronunciation of my Chinese name is /dʒuː lʌ ʃwɛn/. The first character is my family name; the second means joy or happiness; and the final character refers to the daylily, a plant traditionally associated with forgetting sorrow.</p>
-
-  <p>My research explores the application of artificial intelligence to psychiatry, with the aim of advancing AI-assisted mental health care and research. I develop and evaluate AI systems that support clinical decision-making, enhance psychiatric assessment, and improve the quality and accessibility of mental health services.</p>
 </section>
 
 <section class="content-section education-section" aria-labelledby="education-title">
