@@ -529,7 +529,12 @@ html[data-theme="dark"] .masthead {
 /* Keep the homepage narrative and Beyond Research cards closely connected. */
 .about-section + .education-section,
 .page-intro--plain + .interest-gallery {
-  margin-top: clamp(1.75rem, 3vw, 2.5rem);
+  margin-top: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.about-section > p:last-child,
+.beyond-research-intro > h1:last-child {
+  margin-bottom: 0;
 }
 
 .about-section {

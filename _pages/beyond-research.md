@@ -6,7 +6,7 @@ author_profile: true
 nav: false
 ---
 
-<header class="page-intro page-intro--plain">
+<header class="page-intro page-intro--plain beyond-research-intro">
   <h1>Beyond Research</h1>
 </header>
 
