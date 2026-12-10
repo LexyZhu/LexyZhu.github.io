@@ -11,7 +11,7 @@ nav: false
 </header>
 
 <div class="interest-gallery" aria-label="Personal interests">
-  <a class="interest-window interest-window--clickable" href="/figure-skating/">
+  <a class="interest-window interest-window--clickable" href="/figure-skating/" target="_self">
     <div class="interest-window__content">
       <h2>Figure Skating</h2>
       <p>A collection of my figure skating journey, practice milestones, and memorable moments on and off the ice.</p>
