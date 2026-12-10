@@ -23,7 +23,7 @@ nav: false
   <article class="publication-card">
     <div class="publication-card__meta"><span>2026</span><span>Research Square</span></div>
     <h3><a href="https://www.researchsquare.com/article/rs-10473312/v1">Generative AI-powered simulated patients in medical and healthcare education: A scoping review and meta analysis</a></h3>
-    <p class="publication-card__authors">Huizi Yu, Wenkong Wang, Xinxin Lin, Jian Liu, Xingyu Mu, <strong>Lexuan Zhu</strong>, Yuchen Liu, Xixian Chen, Yuze Wei, Yitao Yan, Xinze Wang, Jun Zhao, Shuo Wu, Yi Zhong, Jie Sun, Joey W. Y. Chan, Bryan Ping Yen Yan, Yun Kwok Wing, Kent CY So, Xin Ma, Lin Lu, Lizhou Fan</p>
+    <p class="publication-card__authors">Huizi Yu<sup>*</sup>, Wenkong Wang<sup>*</sup>, Xinxin Lin<sup>*</sup>, Jian Liu, Xingyu Mu, <strong>Lexuan Zhu</strong>, Yuchen Liu, Xixian Chen, Yuze Wei, Yitao Yan, Xinze Wang, Jun Zhao, Shuo Wu, Yi Zhong, Jie Sun, Joey W. Y. Chan, Bryan Ping Yen Yan, Yun Kwok Wing, Kent CY So, Xin Ma, Lin Lu, Lizhou Fan</p>
   </article>
 </section>
 
