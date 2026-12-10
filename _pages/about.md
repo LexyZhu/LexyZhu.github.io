@@ -9,7 +9,6 @@ redirect_from:
 ---
 
 <section class="content-section about-section" id="about">
-  <p class="section-kicker">About</p>
   <h1>About</h1>
 
   <p>Hi! I’m <strong>Lexy Zhu</strong> (朱乐萱). The approximate English pronunciation of my Chinese name is /dʒuː lʌ ʃwɛn/. The first character is my family name; the second means joy or happiness; and the final character refers to the daylily, a plant traditionally associated with forgetting sorrow.</p>
@@ -20,7 +19,6 @@ redirect_from:
 <section class="content-section education-section" aria-labelledby="education-title">
   <div class="section-heading">
     <div>
-      <p class="section-kicker">Academic journey</p>
       <h2 id="education-title">Education</h2>
     </div>
   </div>
