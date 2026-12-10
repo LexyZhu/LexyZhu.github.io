@@ -1,58 +1,56 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Lexy Zhu — AI and mental health researcher"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<section class="content-section about-section" id="about">
+  <p class="section-kicker">About</p>
+  <h1>About</h1>
 
-<span class='anchor' id='about-me'></span>
-# About me
-Hi! My name is Lexy Zhu (朱乐萱). The approximate English pronunciation: /dʒuː lʌ ʃwɛn/. The first character is my family name, inherited from my father; the second means 'joy' or 'happiness'; the final one refers to the daylily, a herbaceous plant traditionally associated with forgetting sorrow.
+  <p>Hi! I’m <strong>Lexy Zhu</strong> (朱乐萱). The approximate English pronunciation of my Chinese name is /dʒuː lʌ ʃwɛn/. The first character is my family name; the second means joy or happiness; and the final character refers to the daylily, a plant traditionally associated with forgetting sorrow.</p>
 
-My research explores the application of artificial intelligence to psychiatry, aiming to advance AI-assisted mental health care and research. Specifically, I develop and evaluate AI systems that support clinical decision-making, enhance psychiatric assessment, and improve the quality and accessibility of mental health services.
+  <p>My research explores the application of artificial intelligence to psychiatry, with the aim of advancing AI-assisted mental health care and research. I develop and evaluate AI systems that support clinical decision-making, enhance psychiatric assessment, and improve the quality and accessibility of mental health services.</p>
+</section>
 
+<section class="content-section education-section" aria-labelledby="education-title">
+  <div class="section-heading">
+    <div>
+      <p class="section-kicker">Academic journey</p>
+      <h2 id="education-title">Education</h2>
+    </div>
+  </div>
 
-## Educational Background
+  <div class="education-list">
+    <article class="education-card">
+      <div class="education-card__date">Sep 2024 – May 2026</div>
+      <div class="education-card__body">
+        <h3>Master of Science in Data Science</h3>
+        <p class="education-card__school">New York University</p>
+        <p class="education-card__location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> New York, USA</p>
+      </div>
+    </article>
 
-Sep 2024 – May 2026: **New York University**, New York, USA, Master of Science in Data Science 
+    <article class="education-card">
+      <div class="education-card__date">Sep 2022 – Jul 2024</div>
+      <div class="education-card__body">
+        <h3>Bachelor of Science with Honours in Statistics</h3>
+        <p class="education-card__school">University of Nottingham</p>
+        <p class="education-card__location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Nottingham, UK</p>
+      </div>
+    </article>
 
-Sep 2022 – Jul 2024: **University of Nottingham**, Nottingham, UK, Bachelor of Science with Honours in Statistics
-
-Sep 2020 – Jul 2022: **University of Nottingham Ningbo China**, Ningbo, China, Bachelor of Science with Honours in Statistics 
-
-
-
-<!--
-# 🔥 News
-
-
-# 📝 Publications 
-
- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
-
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
-
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
-
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
-
-# 🎖 Honors and Awards
-
-# 📖 Educations
--->
+    <article class="education-card">
+      <div class="education-card__date">Sep 2020 – Jul 2022</div>
+      <div class="education-card__body">
+        <h3>Bachelor of Science with Honours in Statistics</h3>
+        <p class="education-card__school">University of Nottingham Ningbo China</p>
+        <p class="education-card__location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Ningbo, China</p>
+      </div>
+    </article>
+  </div>
+</section>
