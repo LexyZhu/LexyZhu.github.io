@@ -11,13 +11,19 @@ nav: false
 </header>
 
 <div class="interest-gallery" aria-label="Personal interests">
-  <a class="interest-window" href="/figure-skating/">
-    <div class="interest-window__visual" aria-hidden="true">
-      <span>⛸️</span>
-    </div>
+  <a class="interest-window interest-window--clickable" href="/figure-skating/">
     <div class="interest-window__content">
       <h2>Figure Skating</h2>
-      <p>View details</p>
+      <p>A collection of my figure skating journey, practice milestones, and memorable moments on and off the ice.</p>
     </div>
+    <span class="interest-window__footer"><span class="interest-window__dot" aria-hidden="true"></span>View posts</span>
   </a>
+
+  <article class="interest-window interest-window--placeholder">
+    <div class="interest-window__content">
+      <h2>More to Come</h2>
+      <p>More interests and personal stories will be added here.</p>
+    </div>
+    <span class="interest-window__footer"><span class="interest-window__dot" aria-hidden="true"></span>Coming soon</span>
+  </article>
 </div>
