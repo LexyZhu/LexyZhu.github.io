@@ -631,7 +631,13 @@ html[data-theme="dark"] .masthead {
 }
 
 .publication-section h2 {
-  font-size: clamp(1.15rem, 2vw, 1.4rem) !important;
+  font-size: var(--section-title-size) !important;
+}
+
+.publication-contribution-note {
+  margin: 0 0 0.45rem !important;
+  color: var(--text-soft);
+  font-size: 0.85rem !important;
 }
 
 .publication-card__meta {
@@ -673,12 +679,6 @@ html[data-theme="dark"] .masthead {
 
 .publication-card__authors strong {
   color: var(--accent);
-}
-
-.publication-card__note {
-  margin-top: -0.7rem !important;
-  color: var(--text-soft);
-  font-size: 0.8rem !important;
 }
 
 .empty-state {
