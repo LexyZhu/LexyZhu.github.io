@@ -630,6 +630,10 @@ html[data-theme="dark"] .masthead {
   box-shadow: 0 9px 28px rgba(36, 48, 42, 0.035);
 }
 
+.publication-card + .publication-card {
+  margin-top: 1rem;
+}
+
 .publication-section h2 {
   font-size: var(--section-title-size) !important;
 }
