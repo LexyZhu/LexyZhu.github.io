@@ -320,6 +320,8 @@ html[data-theme="dark"] .masthead {
   position: sticky !important;
   top: 8rem;
   align-self: start;
+  max-height: none;
+  overflow: visible;
   float: none !important;
   width: auto !important;
   margin: 0 !important;
@@ -347,8 +349,9 @@ html[data-theme="dark"] .masthead {
 
 .profile-card__photo {
   display: block;
-  width: 100%;
+  width: min(82%, 225px);
   aspect-ratio: 1 / 1;
+  margin-inline: auto;
   border: 0;
   border-radius: 1.25rem;
   object-fit: cover;
@@ -357,7 +360,7 @@ html[data-theme="dark"] .masthead {
 }
 
 .profile-card__identity {
-  padding: 1.6rem 0.5rem 0;
+  padding: 1.25rem 0.5rem 0;
 }
 
 .sidebar .profile-card__name {
@@ -387,7 +390,7 @@ html[data-theme="dark"] .masthead {
   display: flex;
   justify-content: center;
   gap: 1rem;
-  margin-top: 1.45rem;
+  margin-top: 1.1rem;
 }
 
 .profile-card__links a {
@@ -411,7 +414,7 @@ html[data-theme="dark"] .masthead {
 }
 
 .interest-card {
-  margin-top: 2rem;
+  margin-top: 1.5rem;
   padding: 1.3rem 1.4rem;
   border: 1px solid var(--line);
   border-radius: 1rem;
@@ -943,6 +946,7 @@ html[data-theme="dark"] .masthead {
 
   .profile-card__photo {
     grid-row: 1 / span 2;
+    width: 100%;
     border-radius: 1rem;
   }
 
